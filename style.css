@@ -1,0 +1,248 @@
+header
+{
+    padding:60px 0;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-position: center center;
+    background-size: cover;
+    background-image: url(https://startbootstrap.github.io/startbootstrap-agency/assets/img/header-bg.jpg);
+}
+
+.navbar
+{
+    background-color: #212529;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+.navbar-brand
+{
+    width: 150px;
+    width: 150px;
+}
+
+.navbar-nav .nav-link
+{
+    color: #fff;
+    margin: 5px 0;
+    transition: 0.5s ease;
+}
+.navbar-nav .nav-link:hover
+{
+    color: #ffc107;
+}
+
+.navbar-expand-lg .navbar-nav .nav-link
+{
+    padding: 0 20px;
+}
+
+.welcome h1
+{
+    font-style: italic;
+}
+.welcome h2
+{
+    font-size: 4.75rem;
+    font-weight: 700;
+}
+.welcome a
+{
+    padding: 18px 40px;
+    font-weight: 700;
+    font-size: 20px;
+}
+.infoimg
+{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 10px solid lightgray;
+    overflow: hidden;
+}
+.infoimg img
+{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    transition: 0.3s ease;
+}
+.infoimg img:hover
+{
+    transform: scale(1.1);
+}
+
+
+#btn
+{
+    color: #f8f9ff;
+    background-color: #212529;
+}
+
+
+
+.darkmode
+{
+    background-color: black;
+    .service h1
+{
+    color: #f8f9ff;
+}
+.servicedata h4
+{
+    color: #f8f9ff;
+}
+.service p
+{
+    color: white;
+    opacity: 70%;
+}
+.servicedata p
+{
+    color: white;
+    opacity: 70%;
+}
+}
+
+.service h1
+{
+    font-weight: 700;
+}
+.service p
+{
+    font-style: italic;
+    font-size: 18px;
+    color: gray;
+}
+
+.servicedata
+{
+    margin: 60px 0;
+}
+.servicedata span
+{
+    font-size: 65px;
+    color: #fff;
+    background-color: #ffc107;
+    padding: 20px 25px;
+    border-radius: 50%;
+}
+.servicedata h4
+{
+    font-weight: 700;
+    margin: 30px 0 15px;
+}
+
+.portbox
+{
+    background-color: #f8f9ff;
+}
+.card
+{
+    overflow: hidden;
+}
+.card img
+{
+    transition: 0.3s ease;
+}
+.card img:hover
+{
+    transform: scale(1.1);
+}
+.carddata h4
+{
+    font-weight: 700;
+}
+.carddata p
+{
+    font-style: italic;
+    color: gray;
+    font-size: 18px;
+}
+
+.teamimg
+{
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    border: 8px solid lightgray;
+    margin: auto;
+    overflow: hidden;
+}
+.teamimg img
+{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    transition: 0.3s ease;
+}
+.teamimg img:hover
+{
+    transform: scale(1.1);
+}
+
+.icons span a
+{
+    color: #fff;
+    background-color: #212529;
+    border-radius: 50%;
+    padding: 10px;
+    border: 1px solid #212529;
+    margin: 0 8px;
+    transition: 0.3s ease;
+}
+.icons span a:hover
+{
+    color: #212529;
+    background-color: #fff;
+    border: 1px solid #212529;
+}
+
+.logo
+{
+    width: 200px;
+    height: 200px;
+    margin: auto;
+}
+
+.logo a img
+{
+    width: 100%;
+    height: 100%;
+}
+
+
+.contactbox
+{
+    background-image: url(https://startbootstrap.github.io/startbootstrap-agency/assets/img/map-image.png);
+    padding: 20px 0;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-position: center center;
+    background-size: cover;
+    background-color: #212529;
+}
+
+.form-control
+{
+    padding: 15px;
+    font-weight: 700;
+}
+
+.send a
+{
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 5px;
+    padding: 0 40px;
+}
+
+.privacy a
+{
+    text-decoration: none;
+    color: #212529;
+    padding: 0 10px;
+}
+
+
